@@ -3,141 +3,162 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
     <title>Klivio Accueil</title>
   </head>
   <body>
     <header>
-      <img src="captures/logo.png" alt="logo de Klivio" />
-      <nav>
-        <a href="#">Les formations</a>
-      </nav>
-      <form action="">
-        <input
-          type="text"
-          placeholder="Rechercher"
-          aria-label="Rechercher sur le site"
-        />
-        <button type="submit">loupe</button>
-      </form>
-      <nav>
-        <a href="#">Connexion</a>
-        <a href="#">Inscription</a>
-      </nav>
+      <div>
+        <img src="captures/logo.png" alt="logo de Klivio" class="header-logo" />
+        <nav>
+          <a href="#" class="formations-link">Les formations</a>
+        </nav>
+      </div>
+
+      <input type="checkbox" id="toggle" class="toggle" />
+      <label for="toggle" class="burger-menu" aria-label="Ouvrir le menu">
+        <div></div>
+        <div></div>
+        <div></div>
+      </label>
+
+      <div class="mobile-menu">
+        <nav class="formations-link-mobile">
+          <a href="#" class="formations-link">Les formations</a>
+        </nav>
+
+        <form class="search-bar">
+          <input
+            type="text"
+            placeholder="Rechercher"
+            aria-label="Rechercher sur le site"
+          />
+          <button type="submit">
+            <img src="captures/icone.svg" alt="loupe" />
+          </button>
+        </form>
+
+        <nav class="log-buttons">
+          <a href="#" class="connexion">Connexion</a>
+          <a href="#" class="inscription">Inscription</a>
+        </nav>
+      </div>
     </header>
-    <section>
+    <section class="hero">
       <h1>Klivio, l'allié de votre progression</h1>
       <p>Les meilleures formations sur le développement personnel</p>
       <a href="#">En savoir plus</a>
     </section>
-    <section>
-      <section>
+    <section class="content">
+      <section class="popular-formations">
         <h2>Les formations populaires</h2>
-        <div>
+        <div class="formation-cards">
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Parler en public</h3>
             <p>Sonia Lefèvre | Coach prise de parole</p>
-            <div role="img" aria-label="Note : 5 sur 5 étoiles">
-              <img src="captures/note-5-etoiles.svg" alt="5 étoiles pleines" />
-            </div>
+            <img
+              src="captures/note-5-etoiles.svg"
+              alt="Note de 5 étoiles sur 5"
+            />
             <p>Gagnez en aisance et captez votre auditoire</p>
           </article>
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Gérer le stress</h3>
             <p>Lucie Garnier | Formatrice</p>
-            <div role="img" aria-label="Note : 4 sur 5 étoiles">
-              <img
-                src="captures/note-4-etoile.svg"
-                alt="4 étoiles pleines et une effacée"
-              />
-            </div>
+            <img
+              src="captures/note-4-etoiles.svg"
+              alt="Note de 4 étoiles sur 5"
+            />
             <p>Apprenez à rester serein face aux défis</p>
           </article>
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Travailler en équipe</h3>
             <p>David Moreau | Expert</p>
-            <div role="img" aria-label="Note : 5 sur 5 étoiles">
-              <img src="captures/note-5-etoiles.svg" alt="5 étoiles pleines" />
-            </div>
+            <img
+              src="captures/note-5-etoiles.svg"
+              alt="Note de 5 étoiles sur 5"
+            />
             <p>Collaborez efficacement, même à distance</p>
           </article>
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Gérer son temps</h3>
             <p>Claire Dumas | Coach organisation</p>
-            <div role="img" aria-label="Note : 4 sur 5 étoiles">
-              <img
-                src="captures/note-4-etoile.svg"
-                alt="4 étoiles pleines et une effacée"
-              />
-            </div>
+            <img
+              src="captures/note-4-etoiles.svg"
+              alt="Note de 4 étoiles sur 5"
+            />
             <p>Optimisez vos journées et gagnez en efficacité</p>
           </article>
         </div>
         <a href="#">Voir plus de formations</a>
       </section>
-      <section>
+      <section class="recent-formations">
         <h2>Les formations récentes</h2>
-        <div>
+        <div class="formation-cards">
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Mieux communiquer</h3>
             <p>Julien Martel | Coach en comm.</p>
-            <div role="img" aria-label="Note : 5 sur 5 étoiles">
-              <img src="captures/note-5-etoiles.svg" alt="5 étoiles pleines" />
-            </div>
+            <img
+              src="captures/note-5-etoiles.svg"
+              alt="Note de 5 étoiles sur 5"
+            />
             <p>Améliorez vos échanges et votre impact relationnel</p>
           </article>
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Maîtriser ses émotions</h3>
             <p>Amel Benali | Psy. du travail</p>
-            <div role="img" aria-label="Note : 5 sur 5 étoiles">
-              <img src="captures/note-4-etoile.svg" alt="5 étoiles pleines" />
-            </div>
+            <img
+              src="captures/note-5-etoiles.svg"
+              alt="Note de 5 étoiles sur 5"
+            />
             <p>Développez calme et intelligence émotionnelle</p>
           </article>
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Résoudre les problèmes</h3>
             <p>Thomas Rivière | Expert</p>
-            <div role="img" aria-label="Note : 4 sur 5 étoiles">
-              <img
-                src="captures/note-5-etoiles.svg"
-                alt="4 étoiles pleines et une effacée"
-              />
-            </div>
+            <img
+              src="captures/note-4-etoiles.svg"
+              alt="Note de 4 étoiles sur 5"
+            />
             <p>Analysez, décidez et trouvez des solutions durables</p>
           </article>
           <article>
             <img src="captures/img-course.png" alt="font vert en image" />
-            <div>15,99 € <s>60 €</s></div>
+            <div class="price"><span>15,99 €</span><s>60 €</s></div>
             <h3>Leadership positif</h3>
             <p>Marc Nguyen | Consultant</p>
-            <div role="img" aria-label="Note : 4 sur 5 étoiles">
-              <img
-                src="captures/note-4-etoile.svg"
-                alt="4 étoiles pleines et une effacée"
-              />
-            </div>
+            <img
+              src="captures/note-4-etoiles.svg"
+              alt="Note de 4 étoiles sur 5"
+            />
             <p>Inspirez, motivez et fédérez votre équipe</p>
           </article>
         </div>
         <a href="#">Voir plus de formations</a>
       </section>
-      <section>
+      <section class="section-customer-review">
         <h2>Avis clients</h2>
-        <div>
+        <div class="customer-review">
           <article>
             <img
               src="captures/juliette.png"
@@ -171,45 +192,42 @@
           </article>
         </div>
       </section>
-      <section>
-        <div>
+      <section class="section-avantage">
+        <div class="avantage-text">
           <h2>Les avantages Klivio</h2>
           <ul>
             <li>
-              <img
-                src="captures/arrow-up-right.svg"
-                alt="icone de flèche"
-              />Suivi de sa progression
+              <img src="captures/arrow-up-right.svg" alt="icone de flèche" />
+              <p>Suivi de sa progression</p>
             </li>
             <li>
-              <img
-                src="captures/edit-01.svg"
-                alt="icone de crayon qui écrit"
-              />Exercices et QCM pour la mise en pratique
+              <img src="captures/edit-01.svg" alt="icone de crayon qui écrit" />
+              <p>Exercices et QCM pour la mise en pratique</p>
             </li>
             <li>
               <img
                 src="captures/download-02.svg"
                 alt="icone de téléchargement"
-              />Possibilité de télécharger/imprimer les formations
+              />
+              <p>Possibilité de télécharger/imprimer les formations</p>
             </li>
             <li>
-              <img src="captures/star-02.svg" alt="icone d'étoile" />Contenu
-              qualitatif et vérifié
+              <img src="captures/star-02.svg" alt="icone d'étoile" />
+              <p>Contenu qualitatif et vérifié</p>
             </li>
             <li>
-              <img
-                src="captures/clock-backward.svg"
-                alt="icone d'horloge"
-              />Suivi en autonomie, 24h/24, 7j/7
+              <img src="captures/clock-backward.svg" alt="icone d'horloge" />
+              <p>Suivi en autonomie, 24h/24, 7j/7</p>
             </li>
             <li>
               <img
                 src="captures/annotation-typing.svg"
                 alt="icone de message"
               />
-              Espaces d’échanges dédiés pour poser ses questions sur les
-              formations
+              <p>
+                Espaces d’échanges dédiés pour poser ses questions sur les
+                formations
+              </p>
             </li>
           </ul>
         </div>
@@ -218,48 +236,55 @@
           alt="photo d'une personne souriante devant son ordinateur"
         />
       </section>
-      <section>
+      <section class="section-create">
         <img
           src="captures/become-author.png"
           alt="photo d'un bureau avec différentes fournitures et de bras d'une personne en train d'écrire"
         />
-        <div>
-          <h2>Créez vos formations avec Klivio</h2>
+        <div class="create-text">
+          <h2>
+            Créez vos formations <span class="not-on-mobile">avec Klivio</span>
+          </h2>
           <ul>
             <li>
               <img
                 src="captures/coin-hand.svg"
                 alt="icone main et pièce de monnaie"
-              />Commission unique, au pourcentage sur les ventes
+              />
+              <p>Commission unique, au pourcentage sur les ventes</p>
             </li>
             <li>
-              <img src="captures/heart.svg" alt="icone de coeur" />Mise en avant
-              sur la plateforme
+              <img src="captures/heart.svg" alt="icone de coeur" />
+              <p>Mise en avant sur la plateforme</p>
             </li>
             <li>
-              <img src="captures/pencil-01.svg" alt="icone de crayon" />Contrôle
-              total sur le cours : contenu, prix
+              <img src="captures/pencil-01.svg" alt="icone de crayon" />
+              <p>Contrôle total sur le cours : contenu, prix</p>
             </li>
             <li>
               <img src="captures/settings.svg" alt="icone d'engrenage" />
-              Fonctionnalités avancées : espace commentaires, possibilité de
-              créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des
-              statistiques des ventes, gestion de codes promos, gestion de la
-              facturation, etc
+              <p>
+                Fonctionnalités avancées : espace commentaires, possibilité de
+                créer des QCM, exercices, vidéos, téléchargement en PDF, suivi
+                des statistiques des ventes, gestion de codes promos, gestion de
+                la facturation, etc
+              </p>
             </li>
             <li>
               <img
                 src="captures/user-profile-square.svg"
                 alt="icone de profil"
               />
-              Le professeur reste 100% propriétaire de sa formation et conserve
-              tous ses droits d’auteur
+              <p>
+                Le professeur reste 100% propriétaire de sa formation et
+                conserve tous ses droits d’auteur
+              </p>
             </li>
           </ul>
         </div>
       </section>
-      <section>
-        <div>
+      <section class="section-about">
+        <div class="about-text">
           <h2>À propos de Klivio</h2>
           <p>
             Chez Klivio, nous défendons des valeurs fondamentales qui
@@ -276,14 +301,14 @@
             notre mission d'offrir des pportunités d'apprentissage de qualité
           </p>
         </div>
-        <div>
+        <div class="about-logo">
           <img src="captures/logo.png" alt="logo de Klivio" />
         </div>
       </section>
-      <section>
+      <section class="section-contact">
         <h2>Nous contacter</h2>
         <form>
-          <div>
+          <div class="contact-row">
             <input type="text" placeholder="Nom" />
             <input type="email" placeholder="Email" />
           </div>
@@ -293,10 +318,14 @@
       </section>
     </section>
     <footer>
-      <div>
-        <div>
-          <img src="captures/logo.png" alt="logo de Klivio" />
-          <div>
+      <div class="footer-container">
+        <div class="footer-top">
+          <img
+            src="captures/logo.png"
+            alt="logo de Klivio"
+            class="footer-logo"
+          />
+          <div class="footer-links">
             <nav>
               <p>Mentions légales</p>
               <ul>
@@ -308,10 +337,10 @@
             </nav>
             <div>
               <p>Coordonnées</p>
-              <ul>
+              <ul class="contact-info">
                 <li>
                   <img src="captures/marker-02.svg" alt="icone de position" />
-                  <p>1 place république, 75003 Paris</p>
+                  <p>1 place république,<br />75003 Paris</p>
                 </li>
                 <li>
                   <img src="captures/phone.svg" alt="icone de téléphone" /><a
@@ -328,13 +357,13 @@
               </ul>
             </div>
           </div>
-          <nav>
-            <a href="#">Connexion</a>
-            <a href="#">Inscription</a>
+          <nav class="footer-auth">
+            <a href="#" class="connexion">Connexion</a>
+            <a href="#" class="inscription">Inscription</a>
           </nav>
         </div>
-        <div></div>
-        <div>
+        <div class="footer-middle-line"></div>
+        <div class="footer-bottom">
           <p>© Klivio - 2025</p>
           <nav>
             <p>Suivez-nous</p>
